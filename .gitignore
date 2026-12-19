@@ -1,0 +1,8 @@
+glowstick
+glowstick-v1
+*.exe
+*.test
+*.out
+*.log
+.env
+.env.*
